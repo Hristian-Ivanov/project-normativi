@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Нормативи в училище — Регистрация</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+  <div class="decor" aria-hidden="true">
+    <svg class="decor-building" viewBox="0 0 320 300">
+      <path d="M10 95 160 10l150 85Z" />
+      <path d="M140 50q20-14 40 0" />
+      <rect x="0" y="95" width="320" height="20" />
+      <path d="M20 115v150M45 115v150M85 115v150M110 115v150M150 115v150M175 115v150M215 115v150M240 115v150M280 115v150" />
+      <rect x="0" y="265" width="320" height="14" />
+      <rect x="-10" y="279" width="340" height="14" />
+    </svg>
+
+    <svg class="decor-book" viewBox="0 0 240 180">
+      <path d="M120 30C95 10 55 5 25 12v150c30-7 70-2 95 18 25-20 65-25 95-18V12C185 5 145 10 120 30Z" />
+      <path d="M120 30v150" />
+      <path d="M10 25v150h100M230 25v150H130" />
+      <path d="M40 40h60M40 55h60M40 70h60M140 40h60M140 55h60M140 70h60" />
+    </svg>
+
+    <svg class="decor-hex decor-hex-1" viewBox="0 0 100 110"><path d="M50 2 96 28v54L50 108 4 82V28Z" /><path d="M50 2v52M4 28l46 26 46-26" /></svg>
+    <svg class="decor-hex decor-hex-2" viewBox="0 0 100 110"><path d="M50 2 96 28v54L50 108 4 82V28Z" /><path d="M50 2v52M4 28l46 26 46-26" /></svg>
+    <svg class="decor-hex decor-hex-3 gold" viewBox="0 0 100 110"><path d="M50 2 96 28v54L50 108 4 82V28Z" /><path d="M50 54v54M4 28l46 26 46-26" /></svg>
+    <svg class="decor-hex decor-hex-4 gold" viewBox="0 0 100 110"><path d="M50 2 96 28v54L50 108 4 82V28Z" /></svg>
+    <svg class="decor-hex decor-hex-5" viewBox="0 0 100 110"><path d="M50 2 96 28v54L50 108 4 82V28Z" /><path d="M50 2v52M4 28l46 26 46-26" /></svg>
+    <svg class="decor-hex decor-hex-6 gold" viewBox="0 0 100 110"><path d="M50 2 96 28v54L50 108 4 82V28Z" /><path d="M50 54v54M4 28l46 26 46-26" /></svg>
+
+    <div class="decor-dots"></div>
+  </div>
+
+  <main class="card">
+    <div class="crest">
+      <span class="crest-line"></span>
+      <svg class="crest-icon" viewBox="0 0 60 70" aria-hidden="true">
+        <path d="M30 3 55 12v22c0 16-11 27-25 33C16 61 5 50 5 34V12Z" />
+        <path d="M30 24c-5-4-11-5-16-4v20c5-1 11 0 16 4 5-4 11-5 16-4V20c-5-1-11 0-16 4Zm0 0v20" />
+      </svg>
+      <span class="crest-line"></span>
+    </div>
+
+    <h1>Създай профил</h1>
+
+    <form action="#" method="post">
+      <div class="field">
+        <label for="first-name">Име</label>
+        <input type="text" id="first-name" name="first_name" placeholder="Въведи име" autocomplete="given-name" maxlength="60" required>
+      </div>
+
+      <div class="field">
+        <label for="last-name">Фамилия</label>
+        <input type="text" id="last-name" name="last_name" placeholder="Въведи фамилия" autocomplete="family-name" maxlength="60" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Имейл адрес</label>
+        <input type="email" id="email" name="email" placeholder="Въведи имейл адрес" autocomplete="email" maxlength="120" required>
+      </div>
+
+      <div class="field">
+        <label for="password">Парола</label>
+        <div class="password-wrap">
+          <input type="password" id="password" name="password" placeholder="Въведи парола" autocomplete="new-password" minlength="8" maxlength="128" required>
+          <button type="button" class="eye" data-toggle-password="password" aria-label="Покажи паролата">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="password-repeat">Повтори паролата</label>
+        <div class="password-wrap">
+          <input type="password" id="password-repeat" name="password_repeat" placeholder="Повтори паролата" autocomplete="new-password" minlength="8" maxlength="128" required>
+          <button type="button" class="eye" data-toggle-password="password-repeat" aria-label="Покажи паролата">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <fieldset class="roles">
+        <legend>Роля</legend>
+        <label class="radio">
+          <input type="radio" name="role" value="teacher" required>
+          <span>Учител</span>
+        </label>
+        <label class="radio">
+          <input type="radio" name="role" value="student">
+          <span>Ученик</span>
+        </label>
+      </fieldset>
+
+      <label class="checkbox">
+        <input type="checkbox" name="terms" required>
+        <span>Съгласявам се с условията</span>
+      </label>
+
+      <button type="submit" class="btn-register">Регистрация</button>
+    </form>
+
+    <p class="switch">Вече имаш профил? <a href="login.html">Вход</a></p>
+  </main>
+
+  <script src="js/password-toggle.js"></script>
+</body>
+</html>
