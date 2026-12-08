@@ -25,7 +25,6 @@ body {
   color: var(--text);
 }
 
-/* ---------- Layout ---------- */
 .auth {
   position: relative;
   width: 100%;
@@ -40,7 +39,6 @@ body {
   overflow: hidden;
 }
 
-/* Thin decorative circles */
 .auth::before,
 .auth::after {
   content: "";
@@ -64,11 +62,11 @@ body {
   top: -340px;
 }
 
-/* ---------- Left side ---------- */
 .auth-intro {
   position: relative;
   z-index: 1;
   display: flex;
+  fill: var(--white);
   flex-direction: column;
   color: #fff;
 }
