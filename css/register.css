@@ -29,7 +29,6 @@ body {
   overflow-x: hidden;
 }
 
-/* ---------- Background line art ---------- */
 .decor {
   position: fixed;
   inset: 0;
@@ -81,7 +80,6 @@ body {
   background-size: 20px 20px;
 }
 
-/* ---------- Card ---------- */
 .card {
   position: relative;
   z-index: 1;
@@ -123,7 +121,6 @@ body {
   margin: 6px 0 26px;
 }
 
-/* ---------- Fields ---------- */
 .field {
   margin-bottom: 18px;
 }
@@ -133,7 +130,7 @@ body {
   display: block;
   font-size: 20px;
   font-weight: 700;
-  color: #222b3a;
+  color: #091d40;
   margin-bottom: 8px;
 }
 
@@ -199,7 +196,6 @@ body {
   outline: 2px solid var(--navy);
 }
 
-/* ---------- Role and terms ---------- */
 .roles {
   border: 0;
   display: grid;
@@ -291,7 +287,6 @@ body {
   outline-offset: 2px;
 }
 
-/* ---------- Button and link ---------- */
 .btn-register {
   width: 100%;
   height: 68px;
@@ -334,7 +329,6 @@ body {
   text-decoration: underline;
 }
 
-/* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .decor-building,
   .decor-book {

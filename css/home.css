@@ -45,9 +45,10 @@ body {
 }
 
 .logo svg {
-  width: 40px;
-  height: 40px;
+  width: 50px;
+  height: 50px;
   fill: var(--white);
+  background: url("../images/logo.jpg") center / cover no-repeat;
 }
 
 .menu {
@@ -80,7 +81,6 @@ body {
   border-radius: 2px;
 }
 
-/* ---------- Hero ---------- */
 .hero {
   position: relative;
   min-height: calc(100vh - 118px);
@@ -96,7 +96,6 @@ body {
   background: url("../images/school.jpg") center / cover no-repeat;
 }
 
-/* Dark blue panel with a diagonal edge, like a brush stroke over the photo */
 .hero-panel {
   position: relative;
   z-index: 1;
